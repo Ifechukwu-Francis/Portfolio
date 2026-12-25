@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="max-w-5xl mx-auto px-6 pt-20 pb-16">
+    <section className="max-w-5xl mx-auto px-6 pt-24 pb-20">
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-10">
         <div className="flex-1">
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
