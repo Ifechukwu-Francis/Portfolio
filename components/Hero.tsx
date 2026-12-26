@@ -8,7 +8,7 @@ export default function Hero() {
             Hey, I’m Ifechukwu Francis.
             <br />
             <span className="text-gray-600 dark:text-gray-300">
-              I'm learning to build backend systems that work.
+              I'm learning to build backend systems.
             </span>
           </h1>
 
