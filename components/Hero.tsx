@@ -1,3 +1,4 @@
+import Image from "next/image";
 export default function Hero() {
   return (
     <section className="max-w-5xl mx-auto px-6 pt-24 pb-20">
@@ -7,13 +8,14 @@ export default function Hero() {
             Hey, I’m Ifechukwu Francis.
             <br />
             <span className="text-gray-600 dark:text-gray-300">
-              I build reliable backend systems.
+              I'm learning to build backend systems that work.
             </span>
           </h1>
 
           <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 max-w-xl">
-            Backend Engineer focused on building clean APIs, scalable systems,
-            and practical solutions using Node.js, TypeScript, and PostgreSQL.
+            Backend Developer working with Node.js, TypeScript, and PostgreSQL.
+            I'm currently deepening my backend knowledge by building real projects
+            and improving with every build.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -32,10 +34,16 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Placeholder for profile image */}
-        <div className="w-36 h-36 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-gray-500 dark:text-gray-400 text-sm shrink-0">
-          Photo
-        </div>
+        
+         
+          <Image
+              src="/Profile.jpeg"
+              alt="Ifechukwu Francis"
+              width={224}
+              height={224}
+              className="w-48 h-48 rounded-full object-cover shrink-0"
+            />
+      
       </div>
     </section>
   );

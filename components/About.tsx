@@ -6,16 +6,23 @@ export default function About() {
       </h2>
 
       <div className="max-w-2xl">
-        <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-          I’m a Backend Engineer passionate about building reliable APIs and
-          scalable systems. I enjoy working with Node.js, TypeScript, and
-          PostgreSQL to create clean and maintainable backend solutions.
+        <p className="text-lg font-normal text-gray-700 dark:text-gray-400 leading-relaxed mb-6">
+          <span className="font-semibold text-gray-900 dark:text-white">
+             I'm a Backend Developer working mainly with Node.js, TypeScript, and PostgreSQL.
+          </span>{" "}
+          My knowledge is still growing, and I'm currently focused on deepening my backend engineering skills and 
+          gaining more hands-on experience by building real projects.
         </p>
 
-        <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-          I’m currently focused on improving my skills in system design,
-          authentication, database design, and API development. I’m also
-          learning Rust to deepen my understanding of systems programming.
+        <p className="text-lg font-normal text-gray-700 dark:text-gray-400 leading-relaxed mb-6">
+          I'm self-driven and curious, and I enjoy researching how things work and solving problems step by step. 
+          I'm eager to learn, open to feedback, and excited to grow by working with and learning from other developers.
+        </p>
+
+        <p className="text-lg font-normal text-gray-700 dark:text-gray-400 leading-relaxed">
+          On the side, I'm learning Rust out of curiosity. It's separate from 
+          my main backend stack for now, but I'm interested 
+          in exploring it more in the future.
         </p>
       </div>
     </section>

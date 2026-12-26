@@ -1,12 +1,23 @@
-const technologies = [
-  { name: "JavaScript", color: "bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-300" },
-  { name: "TypeScript", color: "bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300" },
-  { name: "Node.js", color: "bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300" },
-  { name: "Fastify", color: "bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-200" },
-  { name: "PostgreSQL", color: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/30 dark:text-indigo-300" },
-  { name: "React", color: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/30 dark:text-cyan-300" },
-  { name: "Next.js", color: "bg-black text-white dark:bg-white dark:text-black" },
-  { name: "Git", color: "bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300" },
+import {
+  SiJavascript,
+  SiTypescript,
+  SiNodedotjs,
+  SiFastify,
+  SiPostgresql,
+  SiReact,
+  SiNextdotjs,
+  SiGit,
+} from "react-icons/si";
+
+const techStack = [
+  { name: "JavaScript", icon: SiJavascript, color: "text-yellow-400" },
+  { name: "TypeScript", icon: SiTypescript, color: "text-blue-400" },
+  { name: "Node.js", icon: SiNodedotjs, color: "text-green-500" },
+  { name: "Fastify", icon: SiFastify, color: "text-white" },
+  { name: "PostgreSQL", icon: SiPostgresql, color: "text-blue-300" },
+  { name: "React", icon: SiReact, color: "text-cyan-400" },
+  { name: "Next.js", icon: SiNextdotjs, color: "text-white" },
+  { name: "Git", icon: SiGit, color: "text-orange-500" },
 ];
 
 export default function TechStack() {
@@ -16,16 +27,20 @@ export default function TechStack() {
         Tech Stack
       </h2>
 
-      <div className="flex flex-wrap gap-3">
-        {technologies.map((tech) => (
-          <span
-            key={tech.name}
-            className={`px-4 py-2 rounded-full text-sm font-medium ${tech.color}`}
-          >
-            {tech.name}
-          </span>
-        ))}
-      </div>
+     <div className="flex flex-wrap gap-3">
+  {techStack.map((tech) => {
+    const Icon = tech.icon;
+    return (
+      <span
+        key={tech.name}
+        className="flex items-center gap-2 rounded-full bg-gray-900 px-4 py-2 text-sm font-medium text-gray-200"
+      >
+        <Icon className={`text-base ${tech.color}`} />
+        {tech.name}
+      </span>
+    );
+  })}
+</div>
     </section>
   );
 }
