@@ -19,7 +19,7 @@ const projects = [
   {
     title: "smartlink-bot",
     description:
-      "An automated Telegram bot that bridges Paystack payment webhooks with PostgreSQL transaction tracking and a modular router-integration layer (validated on MikroTik RouterOS via ZeroTier/WireGuard) to sell and dispense Starlink Wi-Fi vouchers with zero manual intervention.",
+      "An automated Telegram bot that bridges Paystack payment webhooks with PostgreSQL transaction tracking and a modular router-integration layer designed for MikroTik RouterOS, currently tested in dry-run mode to sell and dispense Starlink Wi-Fi vouchers with zero manual intervention.",
     tech: ["Python", "Flask", "PostgreSQL", "Paystack API", "python-telegram-bot", "ZeroTier"],
     status: "In Progress",
     links: {
